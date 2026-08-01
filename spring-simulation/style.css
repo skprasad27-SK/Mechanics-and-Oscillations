@@ -1,0 +1,460 @@
+/* ===========================
+   GLOBAL STYLES
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:#eef5ff;
+
+    color:#222;
+
+    line-height:1.6;
+
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+header{
+
+    background:linear-gradient(135deg,#004aad,#0084ff);
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,0.3);
+
+}
+
+header h1{
+
+    font-size:40px;
+
+    margin-bottom:10px;
+
+}
+
+header p{
+
+    font-size:20px;
+
+}
+
+/* ===========================
+   MAIN CONTAINER
+=========================== */
+
+.container{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:30px;
+
+    margin:40px;
+
+}
+
+/* ===========================
+   CONTROL PANEL
+=========================== */
+
+.controls{
+
+    width:340px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+}
+
+.controls h2{
+
+    text-align:center;
+
+    color:#004aad;
+
+    margin-bottom:20px;
+
+}
+
+label{
+
+    display:block;
+
+    margin-top:18px;
+
+    font-weight:bold;
+
+}
+
+input[type=range]{
+
+    width:100%;
+
+    margin-top:10px;
+
+}
+
+.controls p{
+
+    color:#004aad;
+
+    font-weight:bold;
+
+    margin-bottom:10px;
+
+}/* ===========================
+   BUTTONS
+=========================== */
+
+.buttons{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:25px;
+
+}
+
+button{
+
+    padding:12px 18px;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+#startBtn{
+
+    background:#28a745;
+
+}
+
+#pauseBtn{
+
+    background:#ff9800;
+
+}
+
+#resetBtn{
+
+    background:#f44336;
+
+}
+
+button:hover{
+
+    transform:scale(1.08);
+
+}
+
+/* ===========================
+   SIMULATION PANEL
+=========================== */
+
+.simulation{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+}
+
+canvas{
+
+    background:#f5faff;
+
+    border:3px solid #004aad;
+
+    border-radius:10px;
+
+}/* ===========================
+   RESULTS SECTION
+=========================== */
+
+.results{
+
+    margin:40px;
+
+}
+
+.results h2{
+
+    text-align:center;
+
+    color:#004aad;
+
+    margin-bottom:25px;
+
+}
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+    gap:20px;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+    transition:.3s;
+
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+
+}
+
+.card h3{
+
+    color:#004aad;
+
+    margin-bottom:10px;
+
+}
+
+.card p{
+
+    font-size:24px;
+
+    color:#ff5722;
+
+    font-weight:bold;
+
+}
+
+/* ===========================
+   AI PREDICTION
+=========================== */
+
+.prediction{
+
+    margin:40px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+}
+
+.prediction h2{
+
+    color:#004aad;
+
+    margin-bottom:20px;
+
+}
+
+.prediction blockquote{
+
+    background:#eef5ff;
+
+    border-left:5px solid #004aad;
+
+    padding:15px;
+
+    margin:20px 0;
+
+    font-style:italic;
+
+}
+
+.prediction textarea{
+
+    width:100%;
+
+    margin-top:15px;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    border:1px solid #bbb;
+
+    resize:vertical;
+
+}
+
+/* ===========================
+   QUIZ
+=========================== */
+
+.quiz{
+
+    margin:40px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+}
+
+.quiz h2{
+
+    color:#004aad;
+
+    text-align:center;
+
+}
+
+/* ===========================
+   DIGITAL BADGE
+=========================== */
+
+.badge{
+
+    width:180px;
+
+    margin:30px auto;
+
+    padding:20px;
+
+    text-align:center;
+
+    border-radius:50%;
+
+    background:gold;
+
+    color:#222;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    display:none;
+
+}
+
+/* ===========================
+   HORIZONTAL LINE
+=========================== */
+
+hr{
+
+    margin:40px;
+
+    border:none;
+
+    height:2px;
+
+    background:#ddd;
+
+}
+
+/* ===========================
+   MOBILE RESPONSIVE
+=========================== */
+
+@media(max-width:768px){
+
+header h1{
+
+font-size:28px;
+
+}
+
+.container{
+
+margin:20px;
+
+}
+
+.controls{
+
+width:100%;
+
+}
+
+.simulation{
+
+width:100%;
+
+}
+
+canvas{
+
+width:100%;
+
+height:auto;
+
+}
+
+.results{
+
+margin:20px;
+
+}
+
+.prediction{
+
+margin:20px;
+
+}
+
+.quiz{
+
+margin:20px;
+
+}
+
+}

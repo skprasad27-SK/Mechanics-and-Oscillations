@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Spring-Mass Oscillation Simulator</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🎯 Spring–Mass Oscillation Simulator</h1>
+
+<p>B.Sc. Semester-I Physics | Mechanics and Oscillations</p>
+
+</header>
+
+
+<div class="container">
+
+<!-- LEFT PANEL -->
+
+<div class="controls">
+
+<h2>Simulation Controls</h2>
+
+<label>
+Mass (kg)
+</label>
+
+<input
+type="range"
+id="mass"
+min="1"
+max="10"
+value="2">
+
+<p id="massValue">2 kg</p>
+
+
+<label>
+Spring Constant (N/m)
+</label>
+
+<input
+type="range"
+id="spring"
+min="10"
+max="100"
+value="40">
+
+<p id="springValue">40 N/m</p>
+
+
+<label>
+Damping
+</label>
+
+<input
+type="range"
+id="damping"
+min="0"
+max="5"
+step="0.1"
+value="0">
+
+<p id="dampingValue">0</p>
+
+
+<label>
+Initial Amplitude (cm)
+</label>
+
+<input
+type="range"
+id="amp"
+min="20"
+max="150"
+value="80">
+
+<p id="ampValue">80 cm</p>
+
+
+<div class="buttons">
+
+<button id="startBtn">
+▶ Start
+</button>
+
+<button id="pauseBtn">
+⏸ Pause
+</button>
+
+<button id="resetBtn">
+🔄 Reset
+</button>
+
+</div>
+
+</div>
+
+
+<!-- RIGHT PANEL -->
+
+<div class="simulation">
+
+<canvas
+id="canvas"
+width="500"
+height="500">
+</canvas>
+
+</div>
+
+</div>
+
+<hr>
+
+<section class="results">
+
+<h2>Simulation Results</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Time Period</h3>
+
+<p id="period">0</p>
+
+</div>
+
+<div class="card">
+
+<h3>Frequency</h3>
+
+<p id="frequency">0</p>
+
+</div>
+
+<div class="card">
+
+<h3>Oscillations</h3>
+
+<p id="count">0</p>
+
+</div>
+
+<div class="card">
+
+<h3>Kinetic Energy</h3>
+
+<p id="ke">0</p>
+
+</div>
+
+<div class="card">
+
+<h3>Potential Energy</h3>
+
+<p id="pe">0</p>
+
+</div>
+
+</div>
+
+</section>
+
+<hr>
+
+<section class="prediction">
+
+<h2>🤖 AI Prediction Activity</h2>
+
+<p>
+
+Before running the simulation,
+
+ask ChatGPT:
+
+</p>
+
+<blockquote>
+
+"What happens to the time period if the mass is doubled while keeping the spring constant unchanged?"
+
+</blockquote>
+
+<textarea
+rows="5"
+placeholder="Write the AI prediction here...">
+</textarea>
+
+<h3>After Simulation</h3>
+
+<textarea
+rows="5"
+placeholder="Compare the simulation result with the AI prediction.">
+</textarea>
+
+</section>
+
+<hr>
+
+<section class="quiz">
+
+<h2>🎮 Mini Quiz</h2>
+
+<p>(Interactive quiz will be added in Part 5)</p>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
